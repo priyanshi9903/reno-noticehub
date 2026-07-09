@@ -1,40 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Reno NoticeHub
 
-## Getting Started
+A modern campus notice management application built using Next.js, Prisma, TiDB Cloud and Tailwind CSS.
 
-First, run the development server:
+## Live Demo
+
+Vercel:
+<https://reno-noticehub.vercel.app/>
+
+## GitHub Repository
+
+<https://github.com/priyanshi9903/reno-noticehub>
+
+---
+
+## Features
+
+- Create notices
+- Edit notices
+- Delete notices with confirmation
+- Search notices
+- Publish Date support
+- Category selection
+- Priority selection
+- Urgent notices displayed first
+- Server-side validation
+- Responsive UI
+- Hosted on Vercel
+- Database hosted on TiDB Cloud
+
+---
+
+## Tech Stack
+
+- Next.js (Pages Router)
+- Prisma ORM
+- TiDB Cloud (MySQL)
+- Tailwind CSS
+- JavaScript
+
+---
+
+## How to Run Locally
+
+### Clone repository
+
+```bash
+git clone <https://github.com/priyanshi9903/reno-noticehub.git>
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Create a .env file
+
+```env
+DATABASE_URL="mysql://username:password@host/database"
+```
+
+### Generate Prisma Client
+
+```bash
+npx prisma generate
+```
+
+### Start development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+---
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## One Thing I Would Improve
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+With more time, I would implement authentication and role-based access so only authorized administrators can create, edit, and delete notices.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## AI Usage
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+AI was used as a development assistant to:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Discuss implementation approaches
+- Debug React and Prisma issues
+- Improve the UI design
+- Refine validation logic
+- Review code and deployment steps
 
-## Deploy on Vercel
+All implementation decisions, testing, debugging, and final integration were completed manually.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+## Author
+
+Priyanshi Luthra
