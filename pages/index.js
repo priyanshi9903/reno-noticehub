@@ -143,7 +143,7 @@ if (!publishDate) {
 UNIVERSITY PORTAL
 </p>
 
-<h1 className="text-7xl font-black leading-none">
+<h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-none break-words">
 <span className="text-white">
 Reno
 </span>
